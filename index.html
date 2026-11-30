@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A video editor portfolio showcasing cinematic edits, reels, and brand films.">
+  <title>Osama — Video Editor Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a href="#home" class="brand">os<span>a</span>ma</a>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#kind-words">Kind words</a>
+        <a href="#contact" class="navcta">Let’s talk ↗</a>
+      </nav>
+      <button class="menu" aria-label="Open menu"
+        onclick="document.querySelector('.links').classList.toggle('show')">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <span class="eyebrow">Video editor · available for projects</span>
+        <h1>Stories in motion.<br><span>Feel every frame.</span></h1>
+        <p class="lead">I turn raw footage into sharp, cinematic edits that make people stop scrolling and stay for the story.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Explore my work <span>→</span></a>
+          <a class="btn" href="#contact">Start a project <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Selected projects</span>
+          <h2>Four ways to shape a story</h2>
+          <p>Watch these edits across four different video styles.</p>
+        </div>
+        <div class="grid">
+          <article class="work-card">
+            <div class="thumb video-thumb"><span class="tag">Long-form</span><video class="project-video" controls playsinline preload="metadata" aria-label="Long-form video"><source src="https://res.cloudinary.com/oj7f4lsw/video/upload/v1792707819/showreel.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+            <div class="card-body">
+              <small>01 · Long-form</small>
+              <h3>Long-form storytelling</h3>
+              <p>YouTube videos, interviews, and longer stories shaped with clear pacing and polished sound.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="thumb video-thumb vertical-video"><span class="tag">Short-form</span><video class="project-video" id="short-form-video" controls playsinline preload="metadata" aria-label="Short-form video"><source src="assets/short-form.mp4" type="video/mp4">Your browser does not support embedded video.</video><button class="expand-video" type="button" aria-label="Expand short-form video" title="Expand video" onclick="this.previousElementSibling.requestFullscreen()">⛶</button></div>
+            <div class="card-body">
+              <small>02 · Short-form</small>
+              <h3>Reels, Shorts &amp; TikToks</h3>
+              <p>Vertical edits with strong hooks, captions, and quick pacing for social platforms.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="thumb video-thumb vertical-video"><span class="tag">Two-angle</span><video class="project-video" id="two-angle-video" controls playsinline preload="metadata" aria-label="Two-angle video"><source src="https://res.cloudinary.com/oj7f4lsw/video/upload/v1793021293/2_angle.mp4" type="video/mp4">Your browser does not support embedded video.</video><button class="expand-video" type="button" aria-label="Expand two-angle video" title="Expand video" onclick="this.previousElementSibling.requestFullscreen()">⛶</button></div>
+            <div class="card-body">
+              <small>03 · Two-angle editing</small>
+              <h3>Two-angle video editing</h3>
+              <p>Cleanly cut footage from two camera angles for interviews, conversations, and events.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="thumb video-thumb"><span class="tag">Speed ramp</span><video class="project-video" controls playsinline preload="metadata" aria-label="Speed ramp video"><source src="https://res.cloudinary.com/oj7f4lsw/video/upload/v1796064764/speed_ramp.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+            <div class="card-body">
+              <small>04 · Speed ramp</small>
+              <h3>Speed ramp editing</h3>
+              <p>Smooth speed changes that add energy and emphasis to action and transitions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="wrap">
+        <div class="about">
+          <div class="about-art">
+            <img src="assets/osama.jpg" alt="Portrait of Osama, video editor">
+          </div>
+          <div>
+            <span class="eyebrow">A little about me</span>
+            <h2>Good editing should feel effortless.</h2>
+            <p class="muted">I’m a video editor who turns raw footage into engaging stories. I work with <strong>Adobe Premiere Pro</strong> for editing and <strong>Adobe After Effects</strong> for motion graphics, titles, and visual effects.</p>
+            <div class="checks">
+              <div class="check"><b>Adobe Premiere Pro</b>Editing, pacing, and story assembly.</div>
+              <div class="check"><b>Adobe After Effects</b>Motion graphics, titles, and visual effects.</div>
+              <div class="check"><b>Color with feeling</b>A look that fits the story.</div>
+              <div class="check"><b>Easy collaboration</b>Clear updates, smooth handoff.</div>
+            </div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>04</strong><span>Editing styles</span></div>
+          <div class="stat"><strong>02</strong><span>Adobe apps</span></div>
+          <div class="stat"><strong>02</strong><span>Camera angles</span></div>
+          <div class="stat"><strong>✦</strong><span>Care in every cut</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kind-words">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Kind words</span>
+          <h2>What collaborators say</h2>
+        </div>
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <blockquote>“The edit felt exactly like the idea in my head—only clearer, tighter, and more exciting to watch.”</blockquote>
+          <cite>Sample testimonial · Replace with a real client quote (with permission)</cite>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="wrap contact">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>Have a story to tell?</h2>
+          <p class="muted">Tell me a little about your project and what you have in mind. I’ll get back to you to talk through the next steps.</p>
+          <div class="contact-row"><b>Email</b><a href="muradkhalid1q@gmail.com">muradkhalid1q@gmail.com</a></div>
+          <div class="contact-row"><b>Telegram</b><a href="https://t.me/@osama3919">@osama3919</a></div>
+          <div class="contact-row"><b>TikTok</b><a href="www.tiktok.com/@jb63240">Jb|vidio editing</a></div>
+          <p class="note">Replace the sample email, handles, projects, and quote before sharing this page.</p>
+        </div>
+        <div class="contact-card">
+          <h3>What I can help with</h3>
+          <div class="contact-row"><b>01 / Editing</b>Long-form, short-form, and social video</div>
+          <div class="contact-row"><b>02 / Finishing</b>Color, sound polish, titles, and captions</div>
+          <div class="contact-row"><b>03 / Delivery</b>Versions sized for your platform</div>
+          <a class="btn primary" href="mailto:your.email@example.com?subject=Video%20project%20inquiry">Email me about a project ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <a class="brand" href="#home">FR<span>A</span>ME</a>
+      <span>Independent video editor · Portfolio starter</span>
+      <span>© 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.links a').forEach(link =>
+      link.addEventListener('click', () =>
+        document.querySelector('.links').classList.remove('show')
+      )
+    );
+
+    const style = document.createElement('style');
+    style.textContent = '@media(max-width:800px){.links.show{display:flex;position:absolute;top:66px;left:0;right:0;padding:20px;background:#071320;border-bottom:1px solid rgba(148,190,210,.16);flex-direction:column;align-items:stretch;gap:16px}.links.show .navcta{text-align:center}}';
+    document.head.appendChild(style);
+  </script>
+
+  <script>
+    document.documentElement.classList.add('js-motion');
+
+    const revealTargets = document.querySelectorAll(
+      '#work .section-head,#work .work-card,#about .about-art,#about .about>div:nth-child(2),#about .check,#about .stat,#kind-words .section-head,#kind-words .quote,#contact .wrap>div,#contact .contact-row,#contact .contact-card'
+    );
+
+    revealTargets.forEach((element, index) => {
+      element.classList.add('reveal');
+      if (element.classList.contains('work-card') || element.classList.contains('stat')) {
+        element.style.setProperty('--delay', `${(index % 4) * 90}ms`);
+      }
+    });
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -35px 0px' });
+
+    revealTargets.forEach(element => revealObserver.observe(element));
+  </script>
+
+  <script>
+    const navBar = document.querySelector('.topbar');
+    const syncNav = () => navBar.classList.toggle('is-scrolled', window.scrollY > 24);
+    window.addEventListener('scroll', syncNav, { passive: true });
+    syncNav();
+
+    const stats = document.querySelectorAll('#about .stat strong');
+    stats.forEach(number => {
+      const raw = number.textContent.trim();
+      const parts = raw.match(/^(\d+)(.*)$/);
+      if (parts) {
+        number.dataset.count = String(parseInt(parts[1], 10));
+        number.dataset.pad = String(parts[1].length);
+        number.dataset.suffix = parts[2];
+        number.textContent = '0' + parts[2];
+      }
+    });
+
+    const animateStat = stat => {
+      const number = stat.querySelector('strong');
+      if (!number || !number.dataset.count || number.dataset.done) return;
+      number.dataset.done = 'true';
+
+      const target = Number(number.dataset.count);
+      const pad = Number(number.dataset.pad);
+      const suffix = number.dataset.suffix;
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        number.textContent = String(target).padStart(pad, '0') + suffix;
+        return;
+      }
+
+      const start = performance.now();
+      const duration = 1450;
+
+      const tick = now => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 4);
+        const value = Math.round(target * eased);
+        number.textContent = String(value).padStart(pad, '0') + suffix;
+
+        if (progress < 1) requestAnimationFrame(tick);
+      };
+
+      requestAnimationFrame(tick);
+    };
+
+    const statObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateStat(entry.target);
+          statObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('#about .stat').forEach(stat => statObserver.observe(stat));
+  </script>
+</body>
+</html>
+
+
+
